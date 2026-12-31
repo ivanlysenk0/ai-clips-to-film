@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.key
+*.state.json
+*.mp4
+*.mov
+*.wav
+*.mp3
+venv/

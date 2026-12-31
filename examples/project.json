@@ -1,0 +1,15 @@
+{
+  "fps": 24,
+  "size": [1280, 720],
+  "clips": [
+    {"file": "clips/01_valley.mp4", "in": 0, "out": 313},
+    {"file": "clips/02_herd.mp4", "in": 26, "out": 94, "fade": 10},
+    {"file": "clips/03_run.mp4", "in": 2, "out": 721}
+  ],
+  "audio": [
+    {"file": "sound/background.wav", "gain_db": -6, "role": "background"},
+    {"file": "sound/voices.wav"},
+    {"file": "sound/steps.wav", "gain_db": -2.5},
+    {"file": "sound/song.wav", "role": "song", "duck_under": "sound/voices.wav", "duck_db": -3.5}
+  ]
+}

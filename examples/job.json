@@ -1,0 +1,7 @@
+{
+  "model": "kling_4_keyframes",
+  "prompt": "3D animated family film, one continuous shot, no cuts. Static locked-off camera. On the right the red ball rests in the grass and rocks slightly in the wind. On the left, far away, the little fox stands completely still on all four legs and keeps looking at the ball; only one ear twitches. The fox keeps the same face, colours and proportions. Only one fox, only one ball. Avoid: walking, running, extra legs, text.",
+  "first_frame": "frames/start.jpg",
+  "settings": {"mode": "standart", "video_duration": 3, "native_audio": false, "version": "4.0"},
+  "out": "gen/fox_sees_ball.mp4"
+}
